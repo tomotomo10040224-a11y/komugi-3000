@@ -1,0 +1,180 @@
+{
+ "fetched_at": "2026-12-19T14:12:55+09:00",
+ "current": [
+  "110192919",
+  "110192775",
+  "110192823",
+  "110030680"
+ ],
+ "errors": [],
+ "leaflets": {
+  "109610594": {
+   "file": "109610594.jpg",
+   "label": "2026年12月03日～05日 12月03日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9912137.jpg",
+   "bytes": 928953,
+   "first_seen": "2026-12-03T01:47:31+09:00",
+   "last_seen": "2026-12-05T16:46:34+09:00"
+  },
+  "109610642": {
+   "file": "109610642.jpg",
+   "label": "2026年12月03日～05日 12月03日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9912138.jpg",
+   "bytes": 1000426,
+   "first_seen": "2026-12-03T01:47:31+09:00",
+   "last_seen": "2026-12-05T16:46:34+09:00"
+  },
+  "109610744": {
+   "file": "109610744.jpg",
+   "label": "2026年12月05日 12月05日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9912141.jpg",
+   "bytes": 884264,
+   "first_seen": "2026-12-05T11:54:05+09:00",
+   "last_seen": "2026-12-05T16:46:34+09:00"
+  },
+  "109774596": {
+   "file": "109774596.jpg",
+   "label": "2026年12月06日～08日 12月06日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9921831.jpg",
+   "bytes": 1255931,
+   "first_seen": "2026-12-06T11:19:13+09:00",
+   "last_seen": "2026-12-08T19:55:53+09:00"
+  },
+  "109774644": {
+   "file": "109774644.jpg",
+   "label": "2026年12月06日～08日 12月06日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9921832.jpg",
+   "bytes": 1267854,
+   "first_seen": "2026-12-06T11:19:13+09:00",
+   "last_seen": "2026-12-08T19:55:53+09:00"
+  },
+  "109774692": {
+   "file": "109774692.jpg",
+   "label": "2026年12月07日 12月07日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9921833.jpg",
+   "bytes": 656447,
+   "first_seen": "2026-12-07T11:31:53+09:00",
+   "last_seen": "2026-12-07T17:12:10+09:00"
+  },
+  "109774740": {
+   "file": "109774740.jpg",
+   "label": "2026年12月08日 12月08日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9921834.jpg",
+   "bytes": 914786,
+   "first_seen": "2026-12-08T16:06:10+09:00",
+   "last_seen": "2026-12-08T19:55:53+09:00"
+  },
+  "109913238": {
+   "file": "109913238.jpg",
+   "label": "2026年12月09日～11日 12月09日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9929513.jpg",
+   "bytes": 880678,
+   "first_seen": "2026-12-09T14:41:56+09:00",
+   "last_seen": "2026-12-11T19:54:12+09:00"
+  },
+  "109913286": {
+   "file": "109913286.jpg",
+   "label": "2026年12月09日～11日 12月09日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9929514.jpg",
+   "bytes": 981713,
+   "first_seen": "2026-12-09T14:41:56+09:00",
+   "last_seen": "2026-12-11T19:54:12+09:00"
+  },
+  "109913334": {
+   "file": "109913334.jpg",
+   "label": "2026年12月10日 12月10日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9929515.jpg",
+   "bytes": 830387,
+   "first_seen": "2026-12-10T18:32:59+09:00",
+   "last_seen": "2026-12-10T23:29:14+09:00"
+  },
+  "110030680": {
+   "file": "110030680.jpg",
+   "label": "１２月ポイントカレンダー 12月10日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9941805.jpg",
+   "bytes": 465559,
+   "first_seen": "2026-12-10T18:32:59+09:00",
+   "last_seen": "2026-12-19T14:12:55+09:00"
+  },
+  "109913382": {
+   "file": "109913382.jpg",
+   "label": "2026年12月11日 12月11日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9929516.jpg",
+   "bytes": 844454,
+   "first_seen": "2026-12-11T19:54:12+09:00",
+   "last_seen": "2026-12-11T19:54:12+09:00"
+  },
+  "110017054": {
+   "file": "110017054.jpg",
+   "label": "2026年12月12日～14日 12月12日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9941334.jpg",
+   "bytes": 1180640,
+   "first_seen": "2026-12-12T00:06:37+09:00",
+   "last_seen": "2026-12-14T23:06:01+09:00"
+  },
+  "110017103": {
+   "file": "110017103.jpg",
+   "label": "2026年12月13日 12月13日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9941337.jpg",
+   "bytes": 820705,
+   "first_seen": "2026-12-13T18:06:06+09:00",
+   "last_seen": "2026-12-13T22:28:12+09:00"
+  },
+  "110017151": {
+   "file": "110017151.jpg",
+   "label": "2026年12月14日 12月14日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9941338.jpg",
+   "bytes": 863856,
+   "first_seen": "2026-12-14T18:29:56+09:00",
+   "last_seen": "2026-12-14T23:06:01+09:00"
+  },
+  "110152578": {
+   "file": "110152578.jpg",
+   "label": "2026年12月15日～16日 12月15日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9956081.jpg",
+   "bytes": 1160142,
+   "first_seen": "2026-12-16T00:24:37+09:00",
+   "last_seen": "2026-12-16T20:44:24+09:00"
+  },
+  "110152626": {
+   "file": "110152626.jpg",
+   "label": "2026年12月15日～16日 12月15日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9956082.jpg",
+   "bytes": 1161921,
+   "first_seen": "2026-12-16T00:24:37+09:00",
+   "last_seen": "2026-12-16T20:44:24+09:00"
+  },
+  "110192775": {
+   "file": "110192775.jpg",
+   "label": "2026年12月17日～19日 12月17日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9963606.jpg",
+   "bytes": 1146359,
+   "first_seen": "2026-12-17T10:46:25+09:00",
+   "last_seen": "2026-12-19T14:12:55+09:00"
+  },
+  "110192823": {
+   "file": "110192823.jpg",
+   "label": "2026年12月17日～19日 12月17日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9963607.jpg",
+   "bytes": 1213469,
+   "first_seen": "2026-12-17T10:46:25+09:00",
+   "last_seen": "2026-12-19T14:12:55+09:00"
+  },
+  "110192871": {
+   "file": "110192871.jpg",
+   "label": "2026年12月18日 12月18日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9963608.jpg",
+   "bytes": 1276981,
+   "first_seen": "2026-12-18T09:31:37+09:00",
+   "last_seen": "2026-12-18T14:23:47+09:00"
+  },
+  "110192919": {
+   "file": "110192919.jpg",
+   "label": "2026年12月19日 12月19日更新",
+   "image_path": "/images/bargain_office_leaflets/o=true/9963609.jpg",
+   "bytes": 1295462,
+   "first_seen": "2026-12-19T09:27:51+09:00",
+   "last_seen": "2026-12-19T14:12:55+09:00"
+  }
+ }
+}
